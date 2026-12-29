@@ -1,0 +1,28 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "honest-silence"
+version = "0.1.0"
+description = "Tell a quiet stream from a dead one: certified deadband states, a receiver-clock watch that never merges NOT-REPORTING with calm, and the beacon period derived from staleness, latency, tick and drift. Rust core, Python wheel."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+license = { text = "MIT" }
+authors = [{ name = "SuperInstance (Casey DiGennaro)" }]
+keywords = ["deadband", "liveness", "staleness", "telemetry", "sensors"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Rust",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/SuperInstance/honest-silence"
+Repository = "https://github.com/SuperInstance/honest-silence"
+
+[tool.maturin]
+module-name = "honest_silence"
+features = ["pyo3/extension-module"]

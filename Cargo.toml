@@ -1,0 +1,27 @@
+[package]
+name = "honest-silence"
+version = "0.1.1"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Tell a quiet stream from a dead one. A deadband gate with a certified error band gives CHANGED, UNCHANGED-CERTIFIED or INDETERMINATE; a receiver-side watch on its own clock adds NOT-REPORTING and never merges it with calm; the beacon period that keeps a live stream fresh is derived from the staleness bound, link latency, tick and clock drift. no_std, no allocation."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/honest-silence"
+documentation = "https://docs.rs/honest-silence"
+keywords = ["deadband", "liveness", "staleness", "telemetry", "no-std"]
+categories = ["no-std", "no-std::no-alloc", "embedded", "network-programming"]
+include = ["src/**", "examples/**", "tests/**", "README.md", "SPEC.md", "CHANGELOG.md", "LICENSE"]
+
+[features]
+default = []
+# implements std::error::Error
+std = ["honest-core/std"]
+
+[dependencies]
+honest-core = "0.1.1"
+
+[profile.test]
+opt-level = 2
+
+[package.metadata.docs.rs]
+all-features = true
