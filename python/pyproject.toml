@@ -4,7 +4,7 @@ build-backend = "maturin"
 
 [project]
 name = "honest-silence"
-version = "0.1.0"
+version = "0.1.1"
 description = "Tell a quiet stream from a dead one: certified deadband states, a receiver-clock watch that never merges NOT-REPORTING with calm, and the beacon period derived from staleness, latency, tick and drift. Rust core, Python wheel."
 readme = "README.md"
 requires-python = ">=3.9"

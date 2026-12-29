@@ -10,11 +10,13 @@ checksum = "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
 
 [[package]]
 name = "honest-core"
-version = "0.1.0"
+version = "0.1.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f3d325b6a773a0ed43282a9b6b60542d75b53ab79daadeb39ad3c53bae20c0ad"
 
 [[package]]
 name = "honest-silence"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "honest-core",
 ]
